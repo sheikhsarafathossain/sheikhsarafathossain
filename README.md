@@ -6,7 +6,7 @@ In addition to core development across Agile/Scrum and SDLC/AIDLC workflows, I b
 
 ---
 
-**🚀 What I Build & Research**
+**What I Build & Research**
 
 * **AI & Full-Stack Engineering (LaptopChai):** Built a full-stack laptop recommendation and storefront platform indexing 1,875+ verified devices across 24 brands. Engineered an anti-hallucination Hybrid RAG pipeline combining deterministic constraint filtering with FAISS semantic vector search and Groq (Llama 3.3 70B) to generate grounded hardware recommendations.
 * **Blockchain & Security Research (Capstone Thesis):** Co-designed a 5-layer hybrid academic certificate verification framework using Hyperledger Fabric, IPFS/Pinata, and MongoDB—achieving sub-101 ms verification latency, 100% tamper-detection accuracy across mutation testing, and holder-controlled privacy *(manuscript under review)*.
@@ -14,7 +14,7 @@ In addition to core development across Agile/Scrum and SDLC/AIDLC workflows, I b
 
 ---
 
-**🛠️ Technical Stack**
+**Technical Stack**
 
 * **Languages:** Python, Java, JavaScript, Kotlin, PHP, C, SQL, HTML/CSS
 * **Frameworks & AI:** Django, React, Node.js, Express.js, Bootstrap, REST APIs, FAISS, RAG Pipelines, LLMs (Groq), Scikit-learn, Pandas, NumPy
@@ -23,7 +23,7 @@ In addition to core development across Agile/Scrum and SDLC/AIDLC workflows, I b
 
 ---
 
-**🌐 Socials**
+**Socials**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?logo=google-chrome&logoColor=38BDF8)](https://sheikhsarafathossain.lovable.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sheikhsarafathossain)
@@ -32,7 +32,7 @@ In addition to core development across Agile/Scrum and SDLC/AIDLC workflows, I b
 
 ---
 
-**💡 My Coding Philosophy**
+**My Coding Philosophy**
 
 > *“In programming, you don't need to know everything.  
 > You just need to know where to find it, when you need it.”*
