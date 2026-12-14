@@ -25,7 +25,7 @@ In addition to core development across Agile/Scrum and SDLC/AIDLC workflows, I b
 
 **Connect & Links**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0D9488?style=flat)](https://shiekhsarafathossain.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D9488?style=flat)](https://sheikhsarafathossain.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sheikhsarafathossain)
 [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/25511129)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sheikhsarafathossain@gmail.com)
